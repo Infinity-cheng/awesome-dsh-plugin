@@ -1,0 +1,6 @@
+url: https://github.com/Infinity-cheng/dsh-prompt-editor
+name: Infinity-cheng/dsh-prompt-editor
+category: tools
+description:
+  en: A prompt editor for DeepSeek Harness that rewrites drafts into executable prompts with streaming preview, reference-aware selection, diff, undo and stop.
+  zh: 把输入框草稿改写成可执行 prompt 的 DeepSeek Harness 插件，支持流式预览、引用块选区、diff、撤销和停止。
